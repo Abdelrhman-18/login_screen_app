@@ -5,7 +5,7 @@ A sleek, modern, and user-friendly Login Screen built with Flutter. This UI is s
 ---
 
 ## 📸 Preview
-![Screenshot 2026-02-03 203305.png](../../OneDrive/%D8%A7%D9%84%D8%B5%D9%88%D8%B1/Screenshots/Screenshot%202026-02-03%20203305.png)
+<img width="417" height="876" alt="Screenshot 2026-02-03 203305" src="https://github.com/user-attachments/assets/4fb00f0a-2f72-4ec1-addf-a6232d66e75e" />
 
 ---
 
