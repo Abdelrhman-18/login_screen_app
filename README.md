@@ -1,16 +1,28 @@
-# login_screen_app
+# 📱 Modern Arabic Login UI - Flutter
 
-A new Flutter project.
+A sleek, modern, and user-friendly Login Screen built with Flutter. This UI is specifically designed for Arabic-speaking users with full Right-to-Left (RTL) support and a clean professional look.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📸 Preview
+![Screenshot 2026-02-03 203305.png](../../OneDrive/%D8%A7%D9%84%D8%B5%D9%88%D8%B1/Screenshots/Screenshot%202026-02-03%20203305.png)
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## ✨ Key Features
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+* **Full RTL Support:** Properly aligned text and input fields for Arabic language users.
+* **Responsive Layout:** Uses `SingleChildScrollView` to prevent pixel overflow when the keyboard appears.
+* **Password Visibility Toggle:** Interactive eye icon to show/hide the password using Flutter's `StatefulWidget` logic.
+* **Modern Design:** Soft background colors (`blue.shade50`) and rounded borders for a premium feel.
+* **Input Handling:** Customized `TextFormField` with intuitive hint text and icons.
+
+---
+
+## 🛠 Tech Stack
+
+* **Framework:** [Flutter](https://flutter.dev)
+* **Language:** [Dart](https://dart.dev)
+* **UI Components:** Material Design 3.
+
+
